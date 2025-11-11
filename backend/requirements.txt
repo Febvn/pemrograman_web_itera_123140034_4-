@@ -1,0 +1,8 @@
+pyramid
+pyramid_jinja2
+pyramid_beaker
+sqlalchemy
+pyramid_tm
+cornice
+python-dotenv 
+setuptools<81

@@ -1,0 +1,10 @@
+- [x] Remove GoogleLogin component from LoginContainer in App.jsx
+- [x] Pass handleLoginSuccess as onGoogleSuccess prop to Form component in App.jsx
+- [x] Verify that LoginForm.jsx uses the onGoogleSuccess prop correctly (already does)
+- [x] Test the login functionality after changes (frontend started with npx vite)
+- [x] Import Menu icon from lucide-react in App.jsx
+- [x] Add showUserDropdown state in App.jsx
+- [x] Replace logout Button with Menu icon Button in UserSection
+- [x] Add hover dropdown with menu items: Add Other Acc, Sign Out, Change Username, Change Password, Settings
+- [x] Implement onClick handlers: Sign Out calls handleLogout, others show alert
+- [x] Test hover functionality and styling
